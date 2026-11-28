@@ -16,5 +16,8 @@ spec:
     namespace: guestbook-stg
     name: dev
   syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
     syncOptions:
       - CreateNamespace=true
